@@ -1,4 +1,4 @@
 Welcome to the AdOfCode wiki!
 
 see https://adventofcode.com/2020
-java code
+Advent of Code, java version
